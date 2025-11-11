@@ -1,0 +1,5 @@
+{
+  "name": "AI Watermark Remover",
+  "description": "An application that uses AI to remove watermarks from uploaded images. Users can upload a photo, have the watermark removed, and then download the clean image.",
+  "requestFramePermissions": []
+}
